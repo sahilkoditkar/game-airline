@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contrail: airline tycoon</title>
+<meta name="claude:search" content="Contrail is an airline management game played on a real world map in the browser. The player opens airports, draws routes between cities, buys aircraft, upgrades hubs and unlocks 197 countries, in free play or timed scenarios. Bright teal sea, cream land and a red, orange and yellow airline stripe. Also known as an airline tycoon, transport network or flight simulation strategy game.">
+<meta name="description" content="Build an airline and join up the world. A free airline tycoon game that runs in your browser.">
+<meta name="theme-color" content="#3b98b1">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="base" aria-hidden="true"></canvas>
+  <canvas id="live" role="img" aria-label="World map of your airline network. The Routes and World panels list the same information."></canvas>
+
+  <div id="game" hidden>
+    <div id="hud">
+      <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path id="tail" d="M4 36 14 5q1-3 4-3h10q3 0 4 3l5 31Z"/><path fill="#fff" fill-opacity=".9" d="M10.600 17h22.900l1.100 6H8.700Z"/><path fill="#ffc72c" d="M7.800 26h27.400l.9 5H6.200Z"/></svg><b id="h-name"></b></div>
+      <button class="stat main" data-act="view" data-a="finance"><b id="h-cash"></b><small id="h-net"></small></button>
+      <button class="stat" data-act="view" data-a="goals"><b id="h-pax"></b><small>carried</small></button>
+      <button class="stat" data-act="view" data-a="hq"><b id="h-rep"></b><small>reputation</small></button>
+      <button class="stat" data-act="view" data-a="world"><b id="h-land"></b><small>countries</small></button>
+      <button class="stat" data-act="view" data-a="finance"><b id="h-fuel"></b><small>fuel price</small></button>
+      <div class="clock"><span id="h-date"></span><div id="speed" role="group" aria-label="Game speed"></div></div>
+    </div>
+    <nav id="dock" aria-label="Panels"></nav>
+    <div id="alerts" aria-label="Problems"></div>
+    <aside id="panel" hidden></aside>
+    <div id="hint" hidden></div>
+    <div id="coach" hidden></div>
+    <div id="news" role="status" aria-live="polite"></div>
+    <div id="tools">
+      <button class="icon" data-act="zoom" data-a="1.5" aria-label="Zoom in"></button>
+      <button class="icon" data-act="zoom" data-a="0.667" aria-label="Zoom out"></button>
+      <button class="icon" data-act="whole" aria-label="Show your whole network" title="Show your whole network"></button>
+      <button class="icon" data-act="overlay" aria-label="Change route colours" title="Change route colours"></button>
+    </div>
+    <div id="legend" hidden></div>
+  </div>
+
+  <div id="title"></div>
+  <div id="modal" hidden></div>
+</main>
+<noscript><p style="padding:24px">Contrail needs JavaScript to run.</p></noscript>
+<script src="js/world-data.js"></script>
+<script src="js/world.js"></script>
+<script src="js/content.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/map.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
