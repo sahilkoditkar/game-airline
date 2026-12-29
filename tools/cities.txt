@@ -1,0 +1,199 @@
+# region | code | map name [= display name] | wealth 1-3 | IATA City metro-millions; ...
+# "City>GeoName" looks the coordinates up under another spelling.
+NA|US|United States of America=United States|3|JFK New York>New York City 19.8; LAX Los Angeles 12.9; ORD Chicago 9.3; DFW Dallas 8.1; IAH Houston 7.5; ATL Atlanta 6.3; IAD Washington 6.3; MIA Miami 6.2; PHX Phoenix 5.1; BOS Boston 4.9; SFO San Francisco 4.6; DTW Detroit 4.3; SEA Seattle 4.0; MSP Minneapolis 3.7; DEN Denver 3.0; MCO Orlando 2.8; LAS Las Vegas 2.3; SLC Salt Lake City 1.3; MSY New Orleans 1.0; HNL Honolulu 1.0; ANC Anchorage 0.4
+NA|CA|Canada|3|YYZ Toronto 6.4; YUL Montreal>Montréal 4.3; YVR Vancouver 2.8; YYC Calgary 1.6; YEG Edmonton 1.5; YOW Ottawa 1.5; YWG Winnipeg 0.85; YHZ Halifax 0.5
+NA|MX|Mexico|2|MEX Mexico City 22; GDL Guadalajara 5.4; MTY Monterrey 5.3; TIJ Tijuana 2.2; MID Mérida 1.3; CUN Cancún 1.0
+NA|GL|Greenland|3|GOH Nuuk 0.02
+CB|GT|Guatemala|1|GUA Guatemala City 3.1
+CB|BZ|Belize|2|BZE Belize City 0.1
+CB|SV|El Salvador|1|SAL San Salvador 1.8
+CB|HN|Honduras|1|TGU Tegucigalpa 1.5
+CB|NI|Nicaragua|1|MGA Managua 1.1
+CB|CR|Costa Rica|2|SJO San José 1.4
+CB|PA|Panama|2|PTY Panama City>Panamá 1.9
+CB|CU|Cuba|1|HAV Havana 2.1; SCU Santiago de Cuba 0.5
+CB|JM|Jamaica|2|KIN Kingston 1.2
+CB|HT|Haiti|1|PAP Port-au-Prince 2.8
+CB|DO|Dominican Rep.=Dominican Republic|2|SDQ Santo Domingo 3.5; PUJ Punta Cana 0.14
+CB|PR|Puerto Rico|3|SJU San Juan 2.0
+CB|BS|Bahamas|3|NAS Nassau 0.28
+CB|BB|Barbados|3|BGI Bridgetown 0.11
+CB|TT|Trinidad and Tobago|2|POS Port of Spain>Port of Spain 0.55
+CB|LC|Saint Lucia|2|UVF Castries 0.07
+CB|GD|Grenada|2|GND St. George's>Saint George's 0.04
+CB|VC|St. Vin. and Gren.=St Vincent & Grenadines|2|SVD Kingstown 0.03
+CB|AG|Antigua and Barb.=Antigua & Barbuda|3|ANU St. John's>Saint John's 0.05
+CB|DM|Dominica|2|DOM Roseau 0.02
+CB|KN|St. Kitts and Nevis=St Kitts & Nevis|3|SKB Basseterre 0.02
+SA|CO|Colombia|2|BOG Bogotá 11; MDE Medellín 4.1; CLO Cali 2.8; CTG Cartagena 1.1
+SA|VE|Venezuela|1|CCS Caracas 2.9; MAR Maracaibo 2.2
+SA|GY|Guyana|2|GEO Georgetown 0.24
+SA|SR|Suriname|2|PBM Paramaribo 0.24
+SA|EC|Ecuador|2|GYE Guayaquil 3.1; UIO Quito 2.0
+SA|PE|Peru|2|LIM Lima 11; AQP Arequipa 1.1; CUZ Cusco 0.45
+SA|BO|Bolivia|1|LPB La Paz 1.9; VVI Santa Cruz>Santa Cruz de la Sierra 1.8
+SA|BR|Brazil|2|GRU São Paulo 22; GIG Rio de Janeiro 13.5; CNF Belo Horizonte 6.2; BSB Brasília 4.8; REC Recife 4.2; POA Porto Alegre 4.2; FOR Fortaleza 4.1; SSA Salvador 4.0; CWB Curitiba 3.7; BEL Belém 2.4; MAO Manaus 2.3
+SA|PY|Paraguay|1|ASU Asunción 2.3
+SA|UY|Uruguay|3|MVD Montevideo 1.8
+SA|AR|Argentina|2|EZE Buenos Aires 15.4; COR Córdoba 1.6; MDZ Mendoza 1.1; BRC Bariloche>San Carlos de Bariloche 0.13; USH Ushuaia 0.08
+SA|CL|Chile|3|SCL Santiago 6.9; CCP Concepción 1.0; ANF Antofagasta 0.43; PUQ Punta Arenas 0.13
+EU|GB|United Kingdom|3|LHR London 14.3; BHX Birmingham 2.9; MAN Manchester 2.8; GLA Glasgow 1.8; EDI Edinburgh 0.9; BFS Belfast 0.65
+EU|IE|Ireland|3|DUB Dublin 1.5; ORK Cork 0.3
+EU|IS|Iceland|3|KEF Reykjavík 0.23
+EU|NO|Norway|3|OSL Oslo 1.1; BGO Bergen 0.42; TOS Tromsø 0.08
+EU|SE|Sweden|3|ARN Stockholm 2.4; GOT Gothenburg>Göteborg 1.0; LLA Luleå 0.08
+EU|FI|Finland|3|HEL Helsinki 1.5; RVN Rovaniemi 0.065
+EU|DK|Denmark|3|CPH Copenhagen 2.1; AAL Aalborg 0.2
+EU|EE|Estonia|3|TLL Tallinn 0.6
+EU|LV|Latvia|3|RIX Riga 0.86
+EU|LT|Lithuania|3|VNO Vilnius 0.8
+EU|PL|Poland|3|WAW Warsaw 3.1; KRK Kraków 1.7; GDN Gdańsk 1.1; WRO Wrocław 0.9
+EU|DE|Germany|3|BER Berlin 5.2; MUC Munich 3.0; HAM Hamburg 2.8; STR Stuttgart 2.8; FRA Frankfurt>Frankfurt am Main 2.7; CGN Cologne>Köln 2.6
+EU|NL|Netherlands|3|AMS Amsterdam 2.9
+EU|BE|Belgium|3|BRU Brussels 2.5
+EU|LU|Luxembourg|3|LUX Luxembourg 0.64
+EU|FR|France|3|CDG Paris 13; LYS Lyon 2.3; MRS Marseille 1.9; TLS Toulouse 1.5; BOD Bordeaux 1.3; NCE Nice 1.0
+EU|CH|Switzerland|3|ZRH Zürich 1.5; GVA Geneva>Genève 0.65
+EU|AT|Austria|3|VIE Vienna 2.9
+EU|IT|Italy|3|MXP Milan 4.5; FCO Rome 4.3; NAP Naples 3.1; PMO Palermo 1.2; VCE Venice 0.85
+EU|MT|Malta|3|MLA Valletta 0.5
+EU|ES|Spain|3|MAD Madrid 6.8; BCN Barcelona 5.7; VLC Valencia>València 1.6; SVQ Seville>Sevilla 1.5; AGP Málaga 1.0; LPA Las Palmas>Las Palmas de Gran Canaria 0.65; PMI Palma>Palma 0.6
+EU|PT|Portugal|3|LIS Lisbon 2.9; OPO Porto 1.7; FNC Funchal 0.11
+EU|CZ|Czechia|3|PRG Prague 2.7
+EU|SK|Slovakia|3|BTS Bratislava 0.67
+EU|HU|Hungary|3|BUD Budapest 3.0
+EU|SI|Slovenia|3|LJU Ljubljana 0.54
+EU|HR|Croatia|3|ZAG Zagreb 1.1; SPU Split 0.3
+EU|BA|Bosnia and Herz.=Bosnia & Herzegovina|2|SJJ Sarajevo 0.55
+EU|RS|Serbia|2|BEG Belgrade 1.7
+EU|ME|Montenegro|2|TGD Podgorica 0.19
+EU|XK|Kosovo|2|PRN Pristina 0.25
+EU|MK|Macedonia=North Macedonia|2|SKP Skopje 0.6
+EU|AL|Albania|2|TIA Tirana 0.9
+EU|GR|Greece|3|ATH Athens 3.6; SKG Thessaloniki>Thessaloníki 1.1; HER Heraklion>Irákleion 0.2
+EU|BG|Bulgaria|2|SOF Sofia 1.5
+EU|RO|Romania|2|OTP Bucharest 2.3; CLJ Cluj-Napoca 0.4
+EU|MD|Moldova|1|RMO Chișinău 0.7
+EU|UA|Ukraine|1|KBP Kyiv 3.5; ODS Odesa>Odessa 1.0; LWO Lviv 0.8
+EU|BY|Belarus|2|MSQ Minsk 2.0
+EU|RU|Russia|2|SVO Moscow 17; LED Saint Petersburg 5.6; OVB Novosibirsk 1.6; SVX Yekaterinburg 1.5; KZN Kazan>Kazan’ 1.3; IKT Irkutsk 0.62; VVO Vladivostok 0.6; AER Sochi 0.47; YKS Yakutsk 0.36; MMK Murmansk 0.27; PKC Petropavlovsk>Petropavlovsk-Kamchatsky 0.16
+ME|TR|Turkey=Türkiye|2|IST Istanbul 15.8; ESB Ankara 5.8; ADB İzmir>İzmir 3.1; AYT Antalya 1.4
+ME|CY|Cyprus|3|LCA Larnaca 0.2
+ME|GE|Georgia|2|TBS Tbilisi 1.3
+ME|AM|Armenia|2|EVN Yerevan 1.1
+ME|AZ|Azerbaijan|2|GYD Baku 2.4
+ME|IL|Israel|3|TLV Tel Aviv 4.4
+ME|JO|Jordan|2|AMM Amman 2.2
+ME|LB|Lebanon|2|BEY Beirut 2.4
+ME|SY|Syria|1|DAM Damascus 2.5
+ME|IQ|Iraq|1|BGW Baghdad 7.7; BSR Basra>Al Başrah al Qadīmah 1.4; EBL Erbil>Erbil 1.0
+ME|IR|Iran|2|IKA Tehran 12; MHD Mashhad 3.4; SYZ Shiraz 1.8
+ME|SA|Saudi Arabia|3|RUH Riyadh 7.7; JED Jeddah 4.9; MED Medina 1.6; DMM Dammam 1.5
+ME|YE|Yemen|1|SAH Sanaa 3.3; ADE Aden 1.1
+ME|OM|Oman|3|MCT Muscat 1.6; SLL Salalah>Şalālah 0.35
+ME|AE|United Arab Emirates|3|DXB Dubai 3.6; AUH Abu Dhabi 1.6
+ME|QA|Qatar|3|DOH Doha 2.4
+ME|BH|Bahrain|3|BAH Manama 0.7
+ME|KW|Kuwait|3|KWI Kuwait City 3.2
+AS|KZ|Kazakhstan|2|ALA Almaty 2.2; NQZ Astana>Nur-Sultan 1.4
+AS|UZ|Uzbekistan|1|TAS Tashkent 3.0; SKD Samarkand 0.55
+AS|TM|Turkmenistan|1|ASB Ashgabat 1.0
+AS|KG|Kyrgyzstan|1|FRU Bishkek 1.1
+AS|TJ|Tajikistan|1|DYU Dushanbe 0.9
+AS|AF|Afghanistan|1|KBL Kabul 4.6
+AS|IN|India|2|DEL Delhi 33; BOM Mumbai 21.7; CCU Kolkata 15.5; BLR Bengaluru 14; MAA Chennai 12; HYD Hyderabad 11; AMD Ahmedabad 8.7; PNQ Pune 7.3; JAI Jaipur 4.3; LKO Lucknow 4.0; COK Kochi>Cochin 3.4; SXR Srinagar 1.7; GAU Guwahati 1.2; GOI Goa>Panaji 0.6
+AS|PK|Pakistan|1|KHI Karachi 17.6; LHE Lahore 14; ISB Islamabad 3.2
+AS|BD|Bangladesh|1|DAC Dhaka 23.9; CGP Chittagong 5.5
+AS|LK|Sri Lanka|1|CMB Colombo 2.4
+AS|NP|Nepal|1|KTM Kathmandu 1.6
+AS|BT|Bhutan|1|PBH Thimphu 0.12
+AS|MV|Maldives|2|MLE Malé 0.21
+AS|CN|China|2|PVG Shanghai 29.9; PEK Beijing 22; CKG Chongqing 17.8; CAN Guangzhou 14.6; SZX Shenzhen 13; CTU Chengdu 10; WUH Wuhan 8.9; XIY Xi'an 8.7; TAO Qingdao 6.1; HRB Harbin 5.5; URC Ürümqi>Ürümqi 4.9; KMG Kunming 4.7; XMN Xiamen 4.0; SYX Sanya 0.9; LXA Lhasa 0.7
+AS|HK|Hong Kong|3|HKG Hong Kong 7.5
+AS|MO|Macao=Macau|3|MFM Macau>Macau 0.69
+AS|TW|Taiwan|3|TPE Taipei 7.0; KHH Kaohsiung 2.7
+AS|KP|North Korea|1|FNJ Pyongyang 3.2
+AS|KR|South Korea|3|ICN Seoul 25; PUS Busan 3.4; CJU Jeju>Jeju City 0.5
+AS|JP|Japan|3|HND Tokyo 37; KIX Osaka 19; NGO Nagoya 9.5; FUK Fukuoka 5.5; CTS Sapporo 2.7; SDJ Sendai 2.3; OKA Okinawa>Naha 0.9
+AS|MN|Mongolia|1|UBN Ulaanbaatar>Ulan Bator 1.7
+AS|VN|Vietnam|2|SGN Ho Chi Minh City 9.6; HAN Hanoi 6.5; DAD Da Nang 1.2
+AS|LA|Laos|1|VTE Vientiane 0.95
+AS|KH|Cambodia|1|PNH Phnom Penh 2.4; SAI Siem Reap 0.25
+AS|TH|Thailand|2|BKK Bangkok 15; CNX Chiang Mai 1.2; HKT Phuket 0.42
+AS|MM|Myanmar|1|RGN Yangon 5.6; MDL Mandalay 1.5
+AS|MY|Malaysia|2|KUL Kuala Lumpur 8.6; PEN Penang>George Town 2.8; KCH Kuching 0.7; BKI Kota Kinabalu 0.6
+AS|SG|Singapore|3|SIN Singapore 6.0
+AS|BN|Brunei|3|BWN Bandar Seri Begawan 0.28
+AS|ID|Indonesia|2|CGK Jakarta 34; SUB Surabaya 6.5; KNO Medan 3.6; PLM Palembang 1.8; UPG Makassar 1.7; DPS Bali>Denpasar 1.6; BPN Balikpapan 0.74; DJJ Jayapura 0.4
+AS|PH|Philippines|2|MNL Manila 24; CEB Cebu>Cebu City 3.0; DVO Davao 1.9
+AS|TL|Timor-Leste|1|DIL Dili 0.28
+OC|AU|Australia|3|SYD Sydney 5.5; MEL Melbourne 5.3; BNE Brisbane 2.7; PER Perth 2.3; ADL Adelaide 1.5; HBA Hobart 0.25; CNS Cairns 0.16; DRW Darwin 0.15
+OC|NZ|New Zealand|3|AKL Auckland 1.7; CHC Christchurch 0.52; WLG Wellington 0.42; ZQN Queenstown 0.05
+OC|PG|Papua New Guinea|1|POM Port Moresby 0.4
+OC|FJ|Fiji|2|NAN Nadi 0.18
+OC|SB|Solomon Is.=Solomon Islands|1|HIR Honiara 0.09
+OC|VU|Vanuatu|1|VLI Port Vila>Port-Vila 0.05
+OC|NC|New Caledonia|3|NOU Nouméa 0.18
+OC|WS|Samoa|2|APW Apia 0.04
+OC|TO|Tonga|2|TBU Nuku'alofa>Nuku‘alofa 0.035
+OC|KI|Kiribati|1|TRW Tarawa 0.07
+OC|FM|Micronesia|1|PNI Pohnpei>Palikir - National Government Center 0.036
+OC|MH|Marshall Is.=Marshall Islands|2|MAJ Majuro 0.03
+OC|PW|Palau|3|ROR Koror 0.018
+OC|NR|Nauru|2|INU Yaren 0.012
+OC|PF|Fr. Polynesia=French Polynesia|3|PPT Papeete 0.14
+OC|GU|Guam|3|GUM Guam>Hagåtña 0.17
+AF|MA|Morocco|2|CMN Casablanca 3.9; RAK Marrakesh 1.0
+AF|DZ|Algeria|1|ALG Algiers 2.9; ORN Oran 1.5
+AF|TN|Tunisia|2|TUN Tunis 2.4
+AF|LY|Libya|1|TIP Tripoli 1.2; BEN Benghazi 0.85
+AF|EG|Egypt|2|CAI Cairo 22; LXR Luxor 0.5; HRG Hurghada 0.3
+AF|SD|Sudan|1|KRT Khartoum 6.3
+AF|SS|S. Sudan=South Sudan|1|JUB Juba 0.45
+AF|ET|Ethiopia|1|ADD Addis Ababa 5.5
+AF|ER|Eritrea|1|ASM Asmara 0.96
+AF|DJ|Djibouti|1|JIB Djibouti 0.6
+AF|SO|Somalia|1|MGQ Mogadishu 2.6
+AF|KE|Kenya|1|NBO Nairobi 5.3; MBA Mombasa 1.4
+AF|UG|Uganda|1|EBB Kampala 3.8
+AF|RW|Rwanda|1|KGL Kigali 1.2
+AF|BI|Burundi|1|BJM Bujumbura 1.1
+AF|TZ|Tanzania|1|DAR Dar es Salaam 7.8; ZNZ Zanzibar 0.7; JRO Arusha 0.6
+AF|MZ|Mozambique|1|MPM Maputo 1.9; BEW Beira 0.6
+AF|MW|Malawi|1|LLW Lilongwe 1.2
+AF|ZM|Zambia|1|LUN Lusaka 3.2
+AF|ZW|Zimbabwe|1|HRE Harare 1.6; VFA Victoria Falls 0.035
+AF|BW|Botswana|2|GBE Gaborone 0.27
+AF|NA|Namibia|2|WDH Windhoek 0.45
+AF|ZA|South Africa|2|JNB Johannesburg 10; CPT Cape Town 4.9; DUR Durban 3.2
+AF|LS|Lesotho|1|MSU Maseru 0.33
+AF|SZ|eSwatini=Eswatini|1|SHO Manzini 0.1
+AF|MG|Madagascar|1|TNR Antananarivo 3.9
+AF|MU|Mauritius|2|MRU Port Louis 0.15
+AF|SC|Seychelles|3|SEZ Victoria 0.03
+AF|KM|Comoros|1|HAH Moroni 0.06
+AF|AO|Angola|1|LAD Luanda 9.3
+AF|CD|Dem. Rep. Congo=DR Congo|1|FIH Kinshasa 17; FBM Lubumbashi 2.8
+AF|CG|Congo=Congo Republic|1|BZV Brazzaville 2.6
+AF|GA|Gabon|2|LBV Libreville 0.87
+AF|GQ|Eq. Guinea=Equatorial Guinea|2|SSG Malabo 0.3
+AF|ST|São Tomé and Principe=São Tomé & Príncipe|1|TMS São Tomé 0.08
+AF|CM|Cameroon|1|NSI Yaoundé 4.5; DLA Douala 4.0
+AF|CF|Central African Rep.=Central African Republic|1|BGF Bangui 0.96
+AF|TD|Chad|1|NDJ N'Djamena>N'Djaména 1.6
+AF|NG|Nigeria|1|LOS Lagos 16.5; KAN Kano 4.3; ABV Abuja 4.0
+AF|NE|Niger|1|NIM Niamey 1.4
+AF|BJ|Benin|1|COO Cotonou 0.7
+AF|TG|Togo|1|LFW Lomé 2.0
+AF|GH|Ghana|1|KMS Kumasi 3.8; ACC Accra 2.7
+AF|CI|Côte d'Ivoire|1|ABJ Abidjan 5.9
+AF|BF|Burkina Faso|1|OUA Ouagadougou 3.2
+AF|ML|Mali|1|BKO Bamako 2.9
+AF|SN|Senegal|1|DSS Dakar 3.4
+AF|GM|Gambia|1|BJL Banjul 0.48
+AF|GW|Guinea-Bissau|1|OXB Bissau 0.6
+AF|GN|Guinea|1|CKY Conakry 2.1
+AF|SL|Sierra Leone|1|FNA Freetown 1.3
+AF|LR|Liberia|1|ROB Monrovia 1.7
+AF|MR|Mauritania|1|NKC Nouakchott 1.5
+AF|CV|Cabo Verde|2|RAI Praia 0.16
